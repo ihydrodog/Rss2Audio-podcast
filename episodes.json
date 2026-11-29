@@ -3,6 +3,36 @@
     {
       "feed": "pytorch-kr",
       "slug": "pytorch-kr",
+      "date": "2026-11-30",
+      "kind": "daily",
+      "catchup": false,
+      "period_start": "2026-11-29",
+      "period_end": "2026-11-30",
+      "file": "2026-11-30-pytorch-kr.mp3",
+      "published": "2026-11-30T07:32:42+09:00",
+      "entries": [
+        {
+          "title": "DFly2: 타깃 모델의 KV 캐시와 top-k 선택을 통해 긴 컨텍스트의 추측 디코딩을 가속하는 초안 모델(Drafter)",
+          "link": "https://discuss.pytorch.kr/t/12673"
+        },
+        {
+          "title": "Kumo Engine: 수동 피처 엔지니어링 없이도 여러 테이블에서 바로 GNN 예측 모델을 학습하는 NVIDIA 라이브러리",
+          "link": "https://discuss.pytorch.kr/t/12690"
+        }
+      ],
+      "media_type": "audio/mpeg",
+      "duration_seconds": 727.771429,
+      "verification": {
+        "method": "sources_only",
+        "audio_sha256": "d9410df32267e3470473bb09a0961ba0fe1aa467c7108f8fce0a441baea4112e",
+        "objective_truth_guarantee": false
+      },
+      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-11-30/2026-11-30-pytorch-kr.mp3",
+      "size": 11644804
+    },
+    {
+      "feed": "pytorch-kr",
+      "slug": "pytorch-kr",
       "date": "2026-11-29",
       "kind": "weekly",
       "catchup": false,
@@ -2837,41 +2867,6 @@
       ],
       "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-09-30/2026-09-30-pytorch-kr.mp3",
       "size": 33892012
-    },
-    {
-      "feed": "pytorch-kr",
-      "slug": "pytorch-kr",
-      "date": "2026-09-29",
-      "kind": "daily",
-      "catchup": false,
-      "period_start": "2026-09-28",
-      "period_end": "2026-09-29",
-      "file": "2026-09-29-pytorch-kr.mp3",
-      "published": "2026-09-29T09:17:33+09:00",
-      "entries": [
-        {
-          "title": "CLM(Contrastive LM), 대조 학습을 통해 Jev와 같은 형식으로, 상태에 맞는 행동을 빠르게 선택하는 언어 모델",
-          "link": "https://discuss.pytorch.kr/t/clm-contrastive-lm-jev/12013"
-        },
-        {
-          "title": "Liquid AI, VLM 디코딩 속도를 2.66~3.13배 가량 높인 LFM2.5-VL-3B-DSpark 모델 공개",
-          "link": "https://discuss.pytorch.kr/t/liquid-ai-vlm-2-66-3-13-lfm2-5-vl-3b-dspark/12019"
-        },
-        {
-          "title": "Cloudflare가 제안하는 소프트웨어 개발 방법론의 변화: SDLC에서 ADLC로, 배포와 운영까지 에이전트에게 맡기는 소프트웨어 팩토리",
-          "link": "https://discuss.pytorch.kr/t/cloudflare-sdlc-adlc/12021"
-        },
-        {
-          "title": "AI Workers' Inquiry 2026: 영국 AI 기술자들의 업무 강도와 역량 변화에 대한 보고서 [영문/PDF/36p]",
-          "link": "https://discuss.pytorch.kr/t/ai-workers-inquiry-2026-ai-pdf-36p/12022"
-        },
-        {
-          "title": "[2026/09/21 ~ 27] 이번 주에 살펴볼 만한 AI/ML 논문 모음",
-          "link": "https://discuss.pytorch.kr/t/2026-09-21-27-ai-ml/12024"
-        }
-      ],
-      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-09-29/2026-09-29-pytorch-kr.mp3",
-      "size": 41977869
     }
   ]
 }
