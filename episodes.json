@@ -3,6 +3,48 @@
     {
       "feed": "pytorch-kr",
       "slug": "pytorch-kr",
+      "date": "2026-12-01",
+      "kind": "daily",
+      "catchup": false,
+      "period_start": "2026-11-30",
+      "period_end": "2026-12-01",
+      "file": "2026-12-01-pytorch-kr.mp3",
+      "published": "2026-12-01T15:31:08+09:00",
+      "entries": [
+        {
+          "title": "smolvm: 로컬에서 AI 에이전트를 자체 커널 마이크로VM에 격리하고 실행 중인 상태 그대로 분기하는 런타임",
+          "link": "https://discuss.pytorch.kr/t/12692"
+        },
+        {
+          "title": "unkernel: 실제 Linux 커널을 브라우저 및 Cloudflare Workers에서 부팅하는 프로젝트 (feat. 에이전트용 격리 환경)",
+          "link": "https://discuss.pytorch.kr/t/12689"
+        },
+        {
+          "title": "12GB GPU에서 Cosmos 3 Nano 실행: 가중치를 시스템 RAM에 두는 Diffusers 오프로딩 (feat. NVIDIA)",
+          "link": "https://discuss.pytorch.kr/t/12670"
+        },
+        {
+          "title": "MoLT(Mixture-of-Loops Transformer): 루프 사이에 잔차 대신 KV를 넘기는 루프 트랜스포머에 대한 연구",
+          "link": "https://discuss.pytorch.kr/t/12688"
+        },
+        {
+          "title": "[2026/11/23 ~ 29] 이번 주에 살펴볼 만한 AI/ML 논문 모음",
+          "link": "https://discuss.pytorch.kr/t/12694"
+        }
+      ],
+      "media_type": "audio/mpeg",
+      "duration_seconds": 1296.796735,
+      "verification": {
+        "method": "sources_only",
+        "audio_sha256": "ede6cfe4363e8ba30c0b4168c227fb9eb34275a9776dc6312987f2d1cdb7702b",
+        "objective_truth_guarantee": false
+      },
+      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-01/2026-12-01-pytorch-kr.mp3",
+      "size": 20749209
+    },
+    {
+      "feed": "pytorch-kr",
+      "slug": "pytorch-kr",
       "date": "2026-11-30",
       "kind": "daily",
       "catchup": false,
@@ -2832,41 +2874,6 @@
       ],
       "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-01/2026-10-01-pytorch-kr.mp3",
       "size": 31753922
-    },
-    {
-      "feed": "pytorch-kr",
-      "slug": "pytorch-kr",
-      "date": "2026-09-30",
-      "kind": "daily",
-      "catchup": false,
-      "period_start": "2026-09-29",
-      "period_end": "2026-09-30",
-      "file": "2026-09-30-pytorch-kr.mp3",
-      "published": "2026-09-30T08:32:09+09:00",
-      "entries": [
-        {
-          "title": "OpenProse: Markdown 기반의 계약으로 지속적인 AI 작업을 정의하는, AI Agent의 동작을 위한 언어",
-          "link": "https://discuss.pytorch.kr/t/openprose-markdown-ai-ai-agent/12010"
-        },
-        {
-          "title": "180B 모델로, 수학올림피아드 벤치마크(AIME2026) 만점 포함 5개 부문 모조리 1위 랭크 비결 공개",
-          "link": "https://discuss.pytorch.kr/t/180b-aime2026-5-1/12047"
-        },
-        {
-          "title": "Datadog가 공개한 장애 원인 변경을 찾는 에이전트 학습기 활용기: 교사 모델 GLM-5.3의 재현율 87%를 1/20 비용의 Qwen3.5-9B으로",
-          "link": "https://discuss.pytorch.kr/t/datadog-glm-5-3-87-1-20-qwen3-5-9b/12020"
-        },
-        {
-          "title": "Hugging Face Transformers, 이제 GGUF 가중치도 지원하여 바로 불러와 실행 가능 (feat. llama.cpp, ggml)",
-          "link": "https://discuss.pytorch.kr/t/hugging-face-transformers-gguf-feat-llama-cpp-ggml/12036"
-        },
-        {
-          "title": "Laya: 텍스트 생성 없이 한 번의 순전파로 결정을 내리는 Jev 호환 오픈 가중치 모델과 로컬 실행 도구들",
-          "link": "https://discuss.pytorch.kr/t/laya-jev/12027"
-        }
-      ],
-      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-09-30/2026-09-30-pytorch-kr.mp3",
-      "size": 33892012
     }
   ]
 }
