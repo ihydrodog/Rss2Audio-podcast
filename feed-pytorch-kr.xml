@@ -5,10 +5,17 @@
     <link>https://ihydrodog.github.io/Rss2Audio-podcast</link>
     <description>RSS 뉴스로 만든 데일리 팟캐스트</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:31:08 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:42:18 +0900</lastBuildDate>
     <atom:link href="https://ihydrodog.github.io/Rss2Audio-podcast/feed-pytorch-kr.xml" rel="self" type="application/rss+xml" />
     <itunes:author>hyrodog</itunes:author>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>pytorch-kr 2026-12-02</title>
+      <description>&lt;p&gt;오늘의 기사 5개&lt;/p&gt;&lt;p&gt;입력 소스 목록입니다. 실제 음성에서 모든 기사를 다뤘다는 검증 결과는 아닙니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12701"&gt;인터넷 없이 ARM CPU에서 동작하는 음성 통역 파이프라인: 음성 인식 - 받아쓰기 - 번역 - 음성 합성의 4가지 공개 모델을 하나의 기기에서&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12698"&gt;Olmicro: Ai2가 중간 체크포인트 1,707개까지 공개한 275M부터 2.7B까지의 하이브리드 기본 모델 5종&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12703"&gt;Granite Docling V2: 페이지 한 장을 표, 수식, 읽기 순서까지 한 번에 구조화하는 문서 변환 모델 (500M / 2B)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12707"&gt;gpu-unlock: GeForce RTX 텐서 코어의 FP16·BF16 절반 속도 제한을 푸는 Linux 도구 (보고된 효과와 주의점)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12702"&gt;LibreAGI: 공개 모델을 BitTorrent로 보관하는 회원제 트래커 (주로 Abliteration 모델 대상)&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 22:42:18 +0900</pubDate>
+      <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-02/2026-12-02-pytorch-kr.mp3</guid>
+      <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-02/2026-12-02-pytorch-kr.mp3" length="18067583" type="audio/mpeg" />
+    </item>
     <item>
       <title>pytorch-kr 2026-12-01</title>
       <description>&lt;p&gt;오늘의 기사 5개&lt;/p&gt;&lt;p&gt;입력 소스 목록입니다. 실제 음성에서 모든 기사를 다뤘다는 검증 결과는 아닙니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12692"&gt;smolvm: 로컬에서 AI 에이전트를 자체 커널 마이크로VM에 격리하고 실행 중인 상태 그대로 분기하는 런타임&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12689"&gt;unkernel: 실제 Linux 커널을 브라우저 및 Cloudflare Workers에서 부팅하는 프로젝트 (feat. 에이전트용 격리 환경)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12670"&gt;12GB GPU에서 Cosmos 3 Nano 실행: 가중치를 시스템 RAM에 두는 Diffusers 오프로딩 (feat. NVIDIA)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12688"&gt;MoLT(Mixture-of-Loops Transformer): 루프 사이에 잔차 대신 KV를 넘기는 루프 트랜스포머에 대한 연구&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12694"&gt;[2026/11/23 ~ 29] 이번 주에 살펴볼 만한 AI/ML 논문 모음&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
@@ -421,13 +428,6 @@
       <pubDate>Fri, 02 Oct 2026 08:49:59 +0900</pubDate>
       <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-02/2026-10-02-pytorch-kr.mp3</guid>
       <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-02/2026-10-02-pytorch-kr.mp3" length="49308238" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>pytorch-kr 2026-10-01</title>
-      <description>&lt;p&gt;오늘의 기사 7개&lt;/p&gt;&lt;p&gt;입력 소스 목록입니다. 실제 음성에서 모든 기사를 다뤘다는 검증 결과는 아닙니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/402-payment-required-mcp-402-payment-required-what-enterprise-mcp-servers-owe-the-agents-that-pay-them/12038"&gt;402 Payment Required: 엔터프라이즈 MCP 서버가 비용을 지불하는 에이전트에게 지켜야 할 것 (402 Payment Required: What Enterprise MCP Servers Owe the Agents That Pay Them)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/rsi/12057"&gt;재귀적 자가개선(RSI)의 기술적 분류와 차이점 분석&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/relateanything/12041"&gt;RelateAnything: 객체 레이블 없이 관계 어휘를 문자열로 받는 실시간 개방형 관계 예측 모델&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/ember-1-40-kimi-k3-fireworks-ai-x/12040"&gt;Ember-1: 40% 가량 적은 토큰으로 Kimi K3와 비슷한 품질을 보여주는 Fireworks AI의 추론 효율화 모델 (공개X)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/openai-devday-2026-25-dots-gpt-6-1-sol/12053"&gt;OpenAI DevDay 2026 발표 25가지 총정리: 상시 에이전트 dots부터 GPT-6.1 Sol, 플러그인 확장까지&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/openrig-claude-code-codex/12042"&gt;OpenRig: Claude Code와 Codex 세션들을 저장하고 불러올 수 있도록 하는 멀티 에이전트 하네스&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/topic/12052"&gt;포켓몬 옐로에서 좀보이드로: 게임 에이전트의 행동을 어떻게 검증할까&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
-      <pubDate>Thu, 01 Oct 2026 08:32:59 +0900</pubDate>
-      <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-01/2026-10-01-pytorch-kr.mp3</guid>
-      <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-01/2026-10-01-pytorch-kr.mp3" length="31753922" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
