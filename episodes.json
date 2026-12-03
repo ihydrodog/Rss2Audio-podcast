@@ -3,6 +3,68 @@
     {
       "feed": "pytorch-kr",
       "slug": "pytorch-kr",
+      "date": "2026-12-04",
+      "kind": "daily",
+      "catchup": true,
+      "period_start": "2026-12-02",
+      "period_end": "2026-12-04",
+      "file": "2026-12-04-pytorch-kr.mp3",
+      "published": "2026-12-04T02:54:09+09:00",
+      "entries": [
+        {
+          "title": "PPHTML-BD: PPT를 HTML로 바꿔도 밤티나서, HTML을 PPT에 쑤셔 넣었습니다 (VBA 매크로로 WebView2 띄우기)",
+          "link": "https://discuss.pytorch.kr/t/12709"
+        },
+        {
+          "title": "Hugging Face 2026 가을 오픈소스 현황 보고서: 오픈 모델과 프런티어 모델 간의 격차는 몇 달 가량, 비용은 1/10",
+          "link": "https://discuss.pytorch.kr/t/12697"
+        },
+        {
+          "title": "Inkling 2 Mini 및 GLM-5.4 모델에 적용된 Looped Transformer의 구조를 소형 모델로 직접 학습하고 설명한 연구 소개",
+          "link": "https://discuss.pytorch.kr/t/12700"
+        },
+        {
+          "title": "NVIDIA, 문서 파싱 모델 Nemotron 3.5 Parse의 합성 데이터 1,889만 건과 미세조정 레시피 공개",
+          "link": "https://discuss.pytorch.kr/t/12669"
+        },
+        {
+          "title": "Amazon, 1.1T 규모의 코딩 모델 Ergo 공개: 자체 평가는 오픈 모델 1위, 공개 벤치마크는 Kimi K3.1 Pro 보다 낮음",
+          "link": "https://discuss.pytorch.kr/t/12713"
+        },
+        {
+          "title": "Motifcode: 국산 오픈 웨이트 모델 Motif-3의 도구 호출 특성에 맞춰 만든 터미널 코딩 에이전트",
+          "link": "https://discuss.pytorch.kr/t/12715"
+        },
+        {
+          "title": "CellGemma: Google DeepMind가 공개한, Gemma 4 E4B 기반 세포 반응 예측 모델",
+          "link": "https://discuss.pytorch.kr/t/12724"
+        },
+        {
+          "title": "작은 모델 기반의 멀티 에이전트 군집 학습: Qwen3-0.6B 에이전트 4개가 RL로 소통을 배워 성공률 6.6% → 82.3%",
+          "link": "https://discuss.pytorch.kr/t/12671"
+        },
+        {
+          "title": "e-means: Meta FAIR가 공개한, k-means의 25 epoch 오차를 10분의 1 epoch로 따라잡는 미니배치 클러스터링 기법에 대한 연구",
+          "link": "https://discuss.pytorch.kr/t/12726"
+        },
+        {
+          "title": "macOS 샌드박스 정책을 저장하면 실행 중인 프로세스도 바뀔까?",
+          "link": "https://discuss.pytorch.kr/t/12736"
+        }
+      ],
+      "media_type": "audio/mpeg",
+      "duration_seconds": 1233.005714,
+      "verification": {
+        "method": "sources_only",
+        "audio_sha256": "a0dcfe5b2cc7fbdf80abfe464f123be2bc9a4264cda80ccb8be07a15ab143b4e",
+        "objective_truth_guarantee": false
+      },
+      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-04/2026-12-04-pytorch-kr.mp3",
+      "size": 19728553
+    },
+    {
+      "feed": "pytorch-kr",
+      "slug": "pytorch-kr",
       "date": "2026-12-02",
       "kind": "daily",
       "catchup": false,
@@ -2838,41 +2900,6 @@
       ],
       "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-03/2026-10-03-pytorch-kr.mp3",
       "size": 41151412
-    },
-    {
-      "feed": "pytorch-kr",
-      "slug": "pytorch-kr",
-      "date": "2026-10-02",
-      "kind": "daily",
-      "catchup": false,
-      "period_start": "2026-10-01",
-      "period_end": "2026-10-02",
-      "file": "2026-10-02-pytorch-kr.mp3",
-      "published": "2026-10-02T08:49:59+09:00",
-      "entries": [
-        {
-          "title": "Bilibili, 150개 언어의 텍스트와 음성 번역이 가능한 다국어 번역 모델 Index-Translate 5종 공개",
-          "link": "https://discuss.pytorch.kr/t/bilibili-150-index-translate-5/12070"
-        },
-        {
-          "title": "Liquid AI, 문장 생성 대신 Jev 호환 API로 분류 / 라우팅 / 점수를 처리하는 결정 모델 d1 공개",
-          "link": "https://discuss.pytorch.kr/t/liquid-ai-jev-api-d1/12063"
-        },
-        {
-          "title": "ChatGPT Pro 3단계 개편 정리: Pro 200 사용량 축소와 Pro 500 Ultrafast의 속도 대비 비용 (feat. Codex)",
-          "link": "https://discuss.pytorch.kr/t/chatgpt-pro-3-pro-200-pro-500-ultrafast-feat-codex/12054"
-        },
-        {
-          "title": "Google, Gemini 4 Argon 출시: 출력 한도 1M 토큰, 일반 출시에 앞서 사이버 방어 기관에 먼저 제공",
-          "link": "https://discuss.pytorch.kr/t/google-gemini-4-argon-1m/12064"
-        },
-        {
-          "title": "x402 + MCP: 예산 확인은 어디에서 해야 할까 (x402 + MCP: where does the budget check go?)",
-          "link": "https://discuss.pytorch.kr/t/x402-mcp-x402-mcp-where-does-the-budget-check-go/12039"
-        }
-      ],
-      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-02/2026-10-02-pytorch-kr.mp3",
-      "size": 49308238
     }
   ]
 }
