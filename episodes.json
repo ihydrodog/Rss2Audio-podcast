@@ -3,6 +3,52 @@
     {
       "feed": "pytorch-kr",
       "slug": "pytorch-kr",
+      "date": "2026-12-05",
+      "kind": "daily",
+      "catchup": false,
+      "period_start": "2026-12-04",
+      "period_end": "2026-12-05",
+      "file": "2026-12-05-pytorch-kr.mp3",
+      "published": "2026-12-05T08:05:49+09:00",
+      "entries": [
+        {
+          "title": "VLM-Loc: 자연어 설명으로 3D Point Cloud Map에서 위치 찾기",
+          "link": "https://discuss.pytorch.kr/t/12746"
+        },
+        {
+          "title": "MiniMax M4 출시: 화웨이 Ascend 950DT에서 서빙하는 2.74T 멀티모달 MoE 모델 (가중치는 공개 예정)",
+          "link": "https://discuss.pytorch.kr/t/12743"
+        },
+        {
+          "title": "MolmoWeb 2: 화면을 보고 브라우저를 조작하는 오픈 웹 에이전트, 27B 가중치 공개 (실행 조건과 주의점)",
+          "link": "https://discuss.pytorch.kr/t/12742"
+        },
+        {
+          "title": "AutoFA: NVIDIA가 공개한, 코딩 에이전트로 평가 기록을 읽어 실패 원인을 찾아 탐지기 코드로 남기는 도구 프로젝트 (feat. Failure Taxonomy)",
+          "link": "https://discuss.pytorch.kr/t/12699"
+        },
+        {
+          "title": "macOS 샌드박스에서 1 MiB 파일을 해시할 때 걸린 시간은 어디까지의 시간일까?",
+          "link": "https://discuss.pytorch.kr/t/12737"
+        },
+        {
+          "title": "Unlimited SVG: 사진과 도면을 편집 가능한 SVG 코드로 다시 그리는, 활성 파라미터 0.5B 규모의 모델",
+          "link": "https://discuss.pytorch.kr/t/12714"
+        }
+      ],
+      "media_type": "audio/mpeg",
+      "duration_seconds": 1057.28,
+      "verification": {
+        "method": "sources_only",
+        "audio_sha256": "2bd125dc008ffaef876fdcf9df33bd354e3e05bd595455247002965221593ae1",
+        "objective_truth_guarantee": false
+      },
+      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-05/2026-12-05-pytorch-kr.mp3",
+      "size": 16916942
+    },
+    {
+      "feed": "pytorch-kr",
+      "slug": "pytorch-kr",
       "date": "2026-12-04",
       "kind": "daily",
       "catchup": true,
@@ -2873,33 +2919,6 @@
       ],
       "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-04/2026-10-04-weekly-pytorch-kr.mp3",
       "size": 47392135
-    },
-    {
-      "feed": "pytorch-kr",
-      "slug": "pytorch-kr",
-      "date": "2026-10-03",
-      "kind": "daily",
-      "catchup": false,
-      "period_start": "2026-10-02",
-      "period_end": "2026-10-03",
-      "file": "2026-10-03-pytorch-kr.mp3",
-      "published": "2026-10-03T08:39:55+09:00",
-      "entries": [
-        {
-          "title": "dots: 봇 탐지를 피하도록 패치하고, Firefox로 웹 작업을 하는 오픈소스 로컬 브라우저 에이전트 (≠ OpenAI dots)",
-          "link": "https://discuss.pytorch.kr/t/dots-firefox-openai-dots/12078"
-        },
-        {
-          "title": "NVIDIA NeMo Relay로 에이전트 하네스 추적하기: 성공률 뒤에 숨은 호출을 트레이스로 읽는 법 (feat. Hermes Agent)",
-          "link": "https://discuss.pytorch.kr/t/nvidia-nemo-relay-feat-hermes-agent/12076"
-        },
-        {
-          "title": "OpenShell: AI 에이전트의 파일, 네트워크, 자격증명 접근을 선언형 정책으로 제한하는 NVIDIA 샌드박스 런타임",
-          "link": "https://discuss.pytorch.kr/t/openshell-ai-nvidia/12079"
-        }
-      ],
-      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-03/2026-10-03-pytorch-kr.mp3",
-      "size": 41151412
     }
   ]
 }

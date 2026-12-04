@@ -5,10 +5,17 @@
     <link>https://ihydrodog.github.io/Rss2Audio-podcast</link>
     <description>RSS 뉴스로 만든 데일리 팟캐스트</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 02:54:09 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:05:49 +0900</lastBuildDate>
     <atom:link href="https://ihydrodog.github.io/Rss2Audio-podcast/feed-pytorch-kr.xml" rel="self" type="application/rss+xml" />
     <itunes:author>hyrodog</itunes:author>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>pytorch-kr 2026-12-05</title>
+      <description>&lt;p&gt;오늘의 기사 6개&lt;/p&gt;&lt;p&gt;입력 소스 목록입니다. 실제 음성에서 모든 기사를 다뤘다는 검증 결과는 아닙니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12746"&gt;VLM-Loc: 자연어 설명으로 3D Point Cloud Map에서 위치 찾기&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12743"&gt;MiniMax M4 출시: 화웨이 Ascend 950DT에서 서빙하는 2.74T 멀티모달 MoE 모델 (가중치는 공개 예정)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12742"&gt;MolmoWeb 2: 화면을 보고 브라우저를 조작하는 오픈 웹 에이전트, 27B 가중치 공개 (실행 조건과 주의점)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12699"&gt;AutoFA: NVIDIA가 공개한, 코딩 에이전트로 평가 기록을 읽어 실패 원인을 찾아 탐지기 코드로 남기는 도구 프로젝트 (feat. Failure Taxonomy)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12737"&gt;macOS 샌드박스에서 1 MiB 파일을 해시할 때 걸린 시간은 어디까지의 시간일까?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12714"&gt;Unlimited SVG: 사진과 도면을 편집 가능한 SVG 코드로 다시 그리는, 활성 파라미터 0.5B 규모의 모델&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
+      <pubDate>Sat, 05 Dec 2026 08:05:49 +0900</pubDate>
+      <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-05/2026-12-05-pytorch-kr.mp3</guid>
+      <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-05/2026-12-05-pytorch-kr.mp3" length="16916942" type="audio/mpeg" />
+    </item>
     <item>
       <title>pytorch-kr 2026-12-04 (밀린 2026-12-02 ~ 2026-12-04 보충)</title>
       <description>&lt;p&gt;2026-12-02 이후 밀린 기사까지 모은 10개&lt;/p&gt;&lt;p&gt;입력 소스 목록입니다. 실제 음성에서 모든 기사를 다뤘다는 검증 결과는 아닙니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12709"&gt;PPHTML-BD: PPT를 HTML로 바꿔도 밤티나서, HTML을 PPT에 쑤셔 넣었습니다 (VBA 매크로로 WebView2 띄우기)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12697"&gt;Hugging Face 2026 가을 오픈소스 현황 보고서: 오픈 모델과 프런티어 모델 간의 격차는 몇 달 가량, 비용은 1/10&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12700"&gt;Inkling 2 Mini 및 GLM-5.4 모델에 적용된 Looped Transformer의 구조를 소형 모델로 직접 학습하고 설명한 연구 소개&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12669"&gt;NVIDIA, 문서 파싱 모델 Nemotron 3.5 Parse의 합성 데이터 1,889만 건과 미세조정 레시피 공개&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12713"&gt;Amazon, 1.1T 규모의 코딩 모델 Ergo 공개: 자체 평가는 오픈 모델 1위, 공개 벤치마크는 Kimi K3.1 Pro 보다 낮음&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12715"&gt;Motifcode: 국산 오픈 웨이트 모델 Motif-3의 도구 호출 특성에 맞춰 만든 터미널 코딩 에이전트&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12724"&gt;CellGemma: Google DeepMind가 공개한, Gemma 4 E4B 기반 세포 반응 예측 모델&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12671"&gt;작은 모델 기반의 멀티 에이전트 군집 학습: Qwen3-0.6B 에이전트 4개가 RL로 소통을 배워 성공률 6.6% → 82.3%&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12726"&gt;e-means: Meta FAIR가 공개한, k-means의 25 epoch 오차를 10분의 1 epoch로 따라잡는 미니배치 클러스터링 기법에 대한 연구&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12736"&gt;macOS 샌드박스 정책을 저장하면 실행 중인 프로세스도 바뀔까?&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
@@ -421,13 +428,6 @@
       <pubDate>Sun, 04 Oct 2026 07:50:16 +0900</pubDate>
       <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-04/2026-10-04-weekly-pytorch-kr.mp3</guid>
       <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-04/2026-10-04-weekly-pytorch-kr.mp3" length="47392135" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>pytorch-kr 2026-10-03</title>
-      <description>&lt;p&gt;오늘의 기사 3개&lt;/p&gt;&lt;p&gt;입력 소스 목록입니다. 실제 음성에서 모든 기사를 다뤘다는 검증 결과는 아닙니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/dots-firefox-openai-dots/12078"&gt;dots: 봇 탐지를 피하도록 패치하고, Firefox로 웹 작업을 하는 오픈소스 로컬 브라우저 에이전트 (≠ OpenAI dots)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/nvidia-nemo-relay-feat-hermes-agent/12076"&gt;NVIDIA NeMo Relay로 에이전트 하네스 추적하기: 성공률 뒤에 숨은 호출을 트레이스로 읽는 법 (feat. Hermes Agent)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/openshell-ai-nvidia/12079"&gt;OpenShell: AI 에이전트의 파일, 네트워크, 자격증명 접근을 선언형 정책으로 제한하는 NVIDIA 샌드박스 런타임&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
-      <pubDate>Sat, 03 Oct 2026 08:39:55 +0900</pubDate>
-      <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-03/2026-10-03-pytorch-kr.mp3</guid>
-      <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-03/2026-10-03-pytorch-kr.mp3" length="41151412" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
