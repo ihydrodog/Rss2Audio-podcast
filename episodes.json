@@ -3,6 +3,44 @@
     {
       "feed": "pytorch-kr",
       "slug": "pytorch-kr",
+      "date": "2026-12-07",
+      "kind": "daily",
+      "catchup": false,
+      "period_start": "2026-12-06",
+      "period_end": "2026-12-07",
+      "file": "2026-12-07-pytorch-kr.mp3",
+      "published": "2026-12-07T07:42:03+09:00",
+      "entries": [
+        {
+          "title": "Anthropic과 OpenAI, 암호 알고리즘의 약점에 대한 공동 성명 발표, NSA는 양자내성암호(PQC) 즉시 전환 권고",
+          "link": "https://discuss.pytorch.kr/t/12750"
+        },
+        {
+          "title": "ColdWeight, 학습 없이 '지식을 모델 외부 가중치 구조로 구성'한 지식을 추론에 삽입해 벤치마크 기록 대폭 상승 기술",
+          "link": "https://discuss.pytorch.kr/t/12754"
+        },
+        {
+          "title": "CodeFlow: LLM 없이 브라우저에서 저장소 의존성과 변경 영향 범위를 그려주는 도구",
+          "link": "https://discuss.pytorch.kr/t/12733"
+        },
+        {
+          "title": "[도구 업데이트] receipts 0.3.0: 문서 속 인용문을 원문과 대조하기",
+          "link": "https://discuss.pytorch.kr/t/12749"
+        }
+      ],
+      "media_type": "audio/mpeg",
+      "duration_seconds": 878.445714,
+      "verification": {
+        "method": "sources_only",
+        "audio_sha256": "4548439b91a3db987fa8e0c33bf449d020e1f6ec7490f4ed916ba900489fcbaf",
+        "objective_truth_guarantee": false
+      },
+      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-07/2026-12-07-pytorch-kr.mp3",
+      "size": 14055593
+    },
+    {
+      "feed": "pytorch-kr",
+      "slug": "pytorch-kr",
       "date": "2026-12-06",
       "kind": "weekly",
       "catchup": false,
@@ -2923,29 +2961,6 @@
       ],
       "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-06/2026-10-06-pytorch-kr.mp3",
       "size": 34932237
-    },
-    {
-      "feed": "pytorch-kr",
-      "slug": "pytorch-kr",
-      "date": "2026-10-05",
-      "kind": "daily",
-      "catchup": false,
-      "period_start": "2026-10-04",
-      "period_end": "2026-10-05",
-      "file": "2026-10-05-pytorch-kr.mp3",
-      "published": "2026-10-05T07:49:23+09:00",
-      "entries": [
-        {
-          "title": "AstaBrief, Ai2가 공개한, 과학 문헌 인용 보고서를 Claude 기반 모드보다 3.5배 빠르게 쓰는 8B 오픈 모델",
-          "link": "https://discuss.pytorch.kr/t/astabrief-ai2-claude-3-5-8b/12088"
-        },
-        {
-          "title": "humanize: Python 기반의 작업 명세에 따라 Claude Code와 Codex를 실행하며 작업을 수행하는 에이전트 플로우 실행기",
-          "link": "https://discuss.pytorch.kr/t/humanize-python-claude-code-codex/12089"
-        }
-      ],
-      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-05/2026-10-05-pytorch-kr.mp3",
-      "size": 36920803
     }
   ]
 }
