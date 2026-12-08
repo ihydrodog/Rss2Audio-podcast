@@ -5,10 +5,17 @@
     <link>https://ihydrodog.github.io/Rss2Audio-podcast</link>
     <description>RSS 뉴스로 만든 데일리 팟캐스트</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:42:03 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:45:41 +0900</lastBuildDate>
     <atom:link href="https://ihydrodog.github.io/Rss2Audio-podcast/feed-pytorch-kr.xml" rel="self" type="application/rss+xml" />
     <itunes:author>hyrodog</itunes:author>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>MIT 로봇 조작 01장 · 로봇 조작 시스템의 구성</title>
+      <description>&lt;p&gt;MIT 6.4210/6.4212 가을학기 교안을 바탕으로 만든 한국어 학습 오디오입니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://slides.com/tlozano-perez/fall26-lec1"&gt;MIT 1강 원본 슬라이드&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 15:45:41 +0900</pubDate>
+      <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-08/2026-12-08-mit-robotic-manipulation-01.mp3</guid>
+      <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-08/2026-12-08-mit-robotic-manipulation-01.mp3" length="21746460" type="audio/mpeg" />
+    </item>
     <item>
       <title>pytorch-kr 2026-12-07</title>
       <description>&lt;p&gt;오늘의 기사 4개&lt;/p&gt;&lt;p&gt;입력 소스 목록입니다. 실제 음성에서 모든 기사를 다뤘다는 검증 결과는 아닙니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12750"&gt;Anthropic과 OpenAI, 암호 알고리즘의 약점에 대한 공동 성명 발표, NSA는 양자내성암호(PQC) 즉시 전환 권고&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12754"&gt;ColdWeight, 학습 없이 &amp;#x27;지식을 모델 외부 가중치 구조로 구성&amp;#x27;한 지식을 추론에 삽입해 벤치마크 기록 대폭 상승 기술&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12733"&gt;CodeFlow: LLM 없이 브라우저에서 저장소 의존성과 변경 영향 범위를 그려주는 도구&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/12749"&gt;[도구 업데이트] receipts 0.3.0: 문서 속 인용문을 원문과 대조하기&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
@@ -421,13 +428,6 @@
       <pubDate>Wed, 07 Oct 2026 08:41:33 +0900</pubDate>
       <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-07/2026-10-07-pytorch-kr.mp3</guid>
       <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-07/2026-10-07-pytorch-kr.mp3" length="42105684" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>pytorch-kr 2026-10-06</title>
-      <description>&lt;p&gt;오늘의 기사 6개&lt;/p&gt;&lt;p&gt;입력 소스 목록입니다. 실제 음성에서 모든 기사를 다뤘다는 검증 결과는 아닙니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/sql-db-46/12105"&gt;로컬 모델로 SQL을 쓰고 실행하는 에이전트를 붙인 오픈소스 DB 클라이언트, 46개 엔진에서 실제로 되는지 재봤습니다&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/topic/12099"&gt;허깅페이스 공인 벤치마크 리더보드 48개 전수 분석: 데이터 구조, 집계 방법, 그리고 숫자가 말해 주는 것&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/jev-reranking-llm/12091"&gt;Jev 기반 추천 재순위화(Reranking)에 대한 실증 연구: 결정 지향 모델과 LLM 재순위화의 품질 및 지연 시간 비교&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/translate-book-arxiv-arxiv-claude-code/12097"&gt;Translate Book: arXiv - arXiv 논문을 원문 구조 그대로 번역 논문으로 만들어 주는 Claude Code 스킬&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/a-i-g-ai-infra-guard-ai-mcp/12090"&gt;A.I.G(AI-Infra-Guard): AI 인프라와 MCP 서버, 에이전트, 모델을 계층별로 점검하는 텐센트의 레드팀 플랫폼&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/2026-09-28-10-04-ai-ml/12093"&gt;[2026/09/28 ~ 10/04] 이번 주에 살펴볼 만한 AI/ML 논문 모음&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
-      <pubDate>Tue, 06 Oct 2026 10:15:00 +0900</pubDate>
-      <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-06/2026-10-06-pytorch-kr.mp3</guid>
-      <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-06/2026-10-06-pytorch-kr.mp3" length="34932237" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
