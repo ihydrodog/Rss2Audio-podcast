@@ -3,6 +3,32 @@
     {
       "feed": "pytorch-kr",
       "slug": "pytorch-kr",
+      "date": "2026-12-09",
+      "kind": "course",
+      "file": "2026-12-09-mit-robotic-manipulation-02.mp3",
+      "published": "2026-12-09T05:35:32+09:00",
+      "entries": [
+        {
+          "title": "MIT 2강 원본 슬라이드",
+          "link": "https://slides.com/russtedrake/fall26-lec2"
+        }
+      ],
+      "media_type": "audio/mpeg",
+      "duration_seconds": 778.422857,
+      "series": "mit-robotic-manipulation",
+      "chapter": 2,
+      "title": "MIT 로봇 조작 02장 · 조작을 위한 로봇 학습 개요",
+      "verification": {
+        "method": "sources_only",
+        "audio_sha256": "f1a05f694ddb3317bbf9467ff0d0ec7a6faa276c65ebeef39f083778581e4b1c",
+        "objective_truth_guarantee": false
+      },
+      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-09/2026-12-09-mit-robotic-manipulation-02.mp3",
+      "size": 12455227
+    },
+    {
+      "feed": "pytorch-kr",
+      "slug": "pytorch-kr",
       "date": "2026-12-08",
       "kind": "course",
       "file": "2026-12-08-mit-robotic-manipulation-01.mp3",
@@ -2917,37 +2943,6 @@
       ],
       "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-08/2026-10-08-pytorch-kr.mp3",
       "size": 34265647
-    },
-    {
-      "feed": "pytorch-kr",
-      "slug": "pytorch-kr",
-      "date": "2026-10-07",
-      "kind": "daily",
-      "catchup": false,
-      "period_start": "2026-10-06",
-      "period_end": "2026-10-07",
-      "file": "2026-10-07-pytorch-kr.mp3",
-      "published": "2026-10-07T08:41:33+09:00",
-      "entries": [
-        {
-          "title": "재귀적 자기 개선(RSI, Recursive Self-Improvement) 기법에 대한 서베이 연구 (2/2): 검증 계층과 자동 연구, 안전 문제 등",
-          "link": "https://discuss.pytorch.kr/t/rsi-recursive-self-improvement-2-2/12069"
-        },
-        {
-          "title": "재귀적 자기 개선(RSI, Recursive Self-Improvement) 기법에 대한 서베이 연구 (1/2): 분류체계 및 배포 시점, 학습 시점의 자기 개선 루프 등",
-          "link": "https://discuss.pytorch.kr/t/rsi-recursive-self-improvement-1-2/12068"
-        },
-        {
-          "title": "AgentCraft: Claude 에이전트 팀의 코딩 작업을 Minecraft 스튜디오에서 지켜보고 병합하는 모드",
-          "link": "https://discuss.pytorch.kr/t/agentcraft-claude-minecraft/12101"
-        },
-        {
-          "title": "Jev와 유사한 오픈소스 결정 모델에 대한 정리: Decision Index와 JevBench로 비교한 결정 모델 성능 비교",
-          "link": "https://discuss.pytorch.kr/t/jev-decision-index-jevbench/12095"
-        }
-      ],
-      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-07/2026-10-07-pytorch-kr.mp3",
-      "size": 42105684
     }
   ]
 }
