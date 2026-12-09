@@ -3,6 +3,32 @@
     {
       "feed": "pytorch-kr",
       "slug": "pytorch-kr",
+      "date": "2026-12-10",
+      "kind": "course",
+      "file": "2026-12-10-mit-robotic-manipulation-03.mp3",
+      "published": "2026-12-10T08:31:38+09:00",
+      "entries": [
+        {
+          "title": "MIT 3강 원본 슬라이드",
+          "link": "https://slides.com/tlozano-perez/fall26-lec3"
+        }
+      ],
+      "media_type": "audio/mpeg",
+      "duration_seconds": 1125.381224,
+      "series": "mit-robotic-manipulation",
+      "chapter": 3,
+      "title": "MIT 로봇 조작 03장 · 좌표계와 좌표 변환",
+      "verification": {
+        "method": "sources_only",
+        "audio_sha256": "a322ce4774c099ca9c2fea6336ef3ff8ecfb0581f0c447eb5cb93aaae8aace93",
+        "objective_truth_guarantee": false
+      },
+      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-10/2026-12-10-mit-robotic-manipulation-03.mp3",
+      "size": 18006561
+    },
+    {
+      "feed": "pytorch-kr",
+      "slug": "pytorch-kr",
       "date": "2026-12-09",
       "kind": "course",
       "file": "2026-12-09-mit-robotic-manipulation-02.mp3",
@@ -2908,41 +2934,6 @@
       ],
       "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-09/2026-10-09-pytorch-kr.mp3",
       "size": 29422350
-    },
-    {
-      "feed": "pytorch-kr",
-      "slug": "pytorch-kr",
-      "date": "2026-10-08",
-      "kind": "daily",
-      "catchup": false,
-      "period_start": "2026-10-07",
-      "period_end": "2026-10-08",
-      "file": "2026-10-08-pytorch-kr.mp3",
-      "published": "2026-10-08T09:09:28+09:00",
-      "entries": [
-        {
-          "title": "Crafting Apps: Adobe 소프트웨어 7종을 Rust로 다시 구현한 오픈소스 프로젝트 7종 공개",
-          "link": "https://discuss.pytorch.kr/t/crafting-apps-adobe-7-rust-7/12119"
-        },
-        {
-          "title": "Google, 텍스트 전용이던 EmbeddingGemma를 이미지, 영상, 음성까지 넓힌 EmbeddingGemma 2 공개",
-          "link": "https://discuss.pytorch.kr/t/google-embeddinggemma-embeddinggemma-2/12118"
-        },
-        {
-          "title": "경쟁사 벤치마크로 검증한 로컬 문서 파서 성능 비교 (PyMuPDF vs Docling)",
-          "link": "https://discuss.pytorch.kr/t/pymupdf-vs-docling/12120"
-        },
-        {
-          "title": "Reflection AI, 활성 23B로 추론 연산을 줄인 501B 오픈 웨이트 모델 Beam 발표 (가중치는 이번 달 내 공개 예정)",
-          "link": "https://discuss.pytorch.kr/t/reflection-ai-23b-501b-beam/12112"
-        },
-        {
-          "title": "ThinkingBox: 에이전트가 남긴 DB 상태로 채점하고 20번 반복해 신뢰성을 재는 업무 에이전트 벤치마크",
-          "link": "https://discuss.pytorch.kr/t/thinkingbox-db-20/12107"
-        }
-      ],
-      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-08/2026-10-08-pytorch-kr.mp3",
-      "size": 34265647
     }
   ]
 }
