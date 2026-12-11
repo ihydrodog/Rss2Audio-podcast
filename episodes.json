@@ -3,6 +3,32 @@
     {
       "feed": "pytorch-kr",
       "slug": "pytorch-kr",
+      "date": "2026-12-11",
+      "kind": "course",
+      "file": "2026-12-11-mit-robotic-manipulation-04.mp3",
+      "published": "2026-12-11T10:48:04+09:00",
+      "entries": [
+        {
+          "title": "MIT 4강 원본 슬라이드",
+          "link": "https://slides.com/tlozano-perez/fall26-lec4"
+        }
+      ],
+      "media_type": "audio/mpeg",
+      "duration_seconds": 938.34449,
+      "series": "mit-robotic-manipulation",
+      "chapter": 4,
+      "title": "MIT 로봇 조작 04장 · 기초 기구학",
+      "verification": {
+        "method": "sources_only",
+        "audio_sha256": "2b9e0365714f5321efc186942abb76c244158ff306c40296f57fd5d9d06a9886",
+        "objective_truth_guarantee": false
+      },
+      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-11/2026-12-11-mit-robotic-manipulation-04.mp3",
+      "size": 15013973
+    },
+    {
+      "feed": "pytorch-kr",
+      "slug": "pytorch-kr",
       "date": "2026-12-10",
       "kind": "course",
       "file": "2026-12-10-mit-robotic-manipulation-03.mp3",
@@ -2891,49 +2917,6 @@
       ],
       "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-10/2026-10-10-pytorch-kr.mp3",
       "size": 37795186
-    },
-    {
-      "feed": "pytorch-kr",
-      "slug": "pytorch-kr",
-      "date": "2026-10-09",
-      "kind": "daily",
-      "catchup": false,
-      "period_start": "2026-10-08",
-      "period_end": "2026-10-09",
-      "file": "2026-10-09-pytorch-kr.mp3",
-      "published": "2026-10-09T09:16:04+09:00",
-      "entries": [
-        {
-          "title": "Anthropic, Cyber Verification Program 3단계 개편: 검증된 보안팀에 Mythos 5.1 개방",
-          "link": "https://discuss.pytorch.kr/t/anthropic-cyber-verification-program-3-mythos-5-1/12133"
-        },
-        {
-          "title": "Darwin-27B-ZTC: 생성 없는 단일 순전파 판정기와 보정 품질의 정량 분석",
-          "link": "https://discuss.pytorch.kr/t/darwin-27b-ztc/12132"
-        },
-        {
-          "title": "[오픈소스] 협업을 재려면 정보 배치부터 설계해야 했다: AgentWorld 경량 실험장 (비공식)",
-          "link": "https://discuss.pytorch.kr/t/agentworld/12131"
-        },
-        {
-          "title": "Jeff-Code: 0.8B 결정 모델이 턴마다 사고 여부를 골라 Qwen3.8-27B의 작업당 시간을 32% 줄인 Pi 포크",
-          "link": "https://discuss.pytorch.kr/t/jeff-code-0-8b-qwen3-8-27b-32-pi/12122"
-        },
-        {
-          "title": "LoopCD: 루프 트랜스포머의 첫 반복을 약한 참조로 쓰는 학습 없는 대조 디코딩에 대한 Apple의 연구",
-          "link": "https://discuss.pytorch.kr/t/loopcd-apple/12094"
-        },
-        {
-          "title": "Google이 공개한 AI 에이전트 프라이버시와 보안의 51가지 이슈에 대한 워크숍 보고서 [영문/PDF/116p]",
-          "link": "https://discuss.pytorch.kr/t/google-ai-51-pdf-116p/12113"
-        },
-        {
-          "title": "Octop: 서버 한 대로 가족과 소규모 팀이 각자 전용 AI 에이전트를 쓰는 셀프 호스팅 비서 (feat. Tencent)",
-          "link": "https://discuss.pytorch.kr/t/octop-ai-feat-tencent/12124"
-        }
-      ],
-      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-09/2026-10-09-pytorch-kr.mp3",
-      "size": 29422350
     }
   ]
 }
