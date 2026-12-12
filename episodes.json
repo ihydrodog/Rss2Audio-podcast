@@ -3,6 +3,32 @@
     {
       "feed": "pytorch-kr",
       "slug": "pytorch-kr",
+      "date": "2026-12-12",
+      "kind": "course",
+      "file": "2026-12-12-mit-robotic-manipulation-05.mp3",
+      "published": "2026-12-12T10:47:06+09:00",
+      "entries": [
+        {
+          "title": "MIT 5강 원본 슬라이드",
+          "link": "https://slides.com/tlozano-perez/fall26-lec5"
+        }
+      ],
+      "media_type": "audio/mpeg",
+      "duration_seconds": 1027.395918,
+      "series": "mit-robotic-manipulation",
+      "chapter": 5,
+      "title": "MIT 로봇 조작 05장 · 최적화로 푸는 기구학",
+      "verification": {
+        "method": "sources_only",
+        "audio_sha256": "11b59c0b73a093a5351f10dcbc83282b28ae9e65e9fd163065ea7dc4a930a96e",
+        "objective_truth_guarantee": false
+      },
+      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-12/2026-12-12-mit-robotic-manipulation-05.mp3",
+      "size": 16438796
+    },
+    {
+      "feed": "pytorch-kr",
+      "slug": "pytorch-kr",
       "date": "2026-12-11",
       "kind": "course",
       "file": "2026-12-11-mit-robotic-manipulation-04.mp3",
@@ -2886,37 +2912,6 @@
       ],
       "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-11/2026-10-11-weekly-pytorch-kr.mp3",
       "size": 29288630
-    },
-    {
-      "feed": "pytorch-kr",
-      "slug": "pytorch-kr",
-      "date": "2026-10-10",
-      "kind": "daily",
-      "catchup": false,
-      "period_start": "2026-10-09",
-      "period_end": "2026-10-10",
-      "file": "2026-10-10-pytorch-kr.mp3",
-      "published": "2026-10-10T08:56:27+09:00",
-      "entries": [
-        {
-          "title": "Hunk: 코딩 에이전트가 남긴 코드 변경 내역을 검토하는 터미널 diff 뷰어 프로젝트",
-          "link": "https://discuss.pytorch.kr/t/hunk-diff/12123"
-        },
-        {
-          "title": "Liquid AI, 엣지 기기에서 한 번의 순전파로 판단하는 결정 모델 d1-3B와 d1-omni-600M 공개",
-          "link": "https://discuss.pytorch.kr/t/liquid-ai-d1-3b-d1-omni-600m/12130"
-        },
-        {
-          "title": "허깅페이스 리더보드에서 JEV를 5위로 밀어내고 1위를 차지한 한국의 ZTC 기술 분석",
-          "link": "https://discuss.pytorch.kr/t/jev-5-1-ztc/12136"
-        },
-        {
-          "title": "Google과 NBER이 공개한 특허변호사 133명과 AI의 협업 실험 결과: 특허 초안은 좋아졌지만 주니어의 실력은 늘지 않았음",
-          "link": "https://discuss.pytorch.kr/t/google-nber-133-ai/12134"
-        }
-      ],
-      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-10/2026-10-10-pytorch-kr.mp3",
-      "size": 37795186
     }
   ]
 }
