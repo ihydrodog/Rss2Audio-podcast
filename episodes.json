@@ -3,6 +3,32 @@
     {
       "feed": "pytorch-kr",
       "slug": "pytorch-kr",
+      "date": "2026-12-14",
+      "kind": "course",
+      "file": "2026-12-14-mit-robotic-manipulation-07.mp3",
+      "published": "2026-12-14T09:03:42+09:00",
+      "entries": [
+        {
+          "title": "MIT 7강 원본 슬라이드",
+          "link": "https://slides.com/tlozano-perez/fall26-lec7"
+        }
+      ],
+      "media_type": "audio/mpeg",
+      "duration_seconds": 1058.899592,
+      "series": "mit-robotic-manipulation",
+      "chapter": 7,
+      "title": "MIT 로봇 조작 07장 · 정역학과 파지",
+      "verification": {
+        "method": "sources_only",
+        "audio_sha256": "b2fe6efb3c72f84be494eb0630251c1fb8c4e94497bd4f4cd08efe3198eae6c0",
+        "objective_truth_guarantee": false
+      },
+      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-14/2026-12-14-mit-robotic-manipulation-07.mp3",
+      "size": 16942855
+    },
+    {
+      "feed": "pytorch-kr",
+      "slug": "pytorch-kr",
       "date": "2026-12-13",
       "kind": "course",
       "file": "2026-12-13-mit-robotic-manipulation-06.mp3",
@@ -2796,33 +2822,6 @@
       ],
       "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-13/2026-10-13-pytorch-kr.mp3",
       "size": 27530900
-    },
-    {
-      "feed": "pytorch-kr",
-      "slug": "pytorch-kr",
-      "date": "2026-10-12",
-      "kind": "daily",
-      "catchup": false,
-      "period_start": "2026-10-11",
-      "period_end": "2026-10-12",
-      "file": "2026-10-12-pytorch-kr.mp3",
-      "published": "2026-10-12T08:32:22+09:00",
-      "entries": [
-        {
-          "title": "LLM-as-Jev: 범용 LLM을 학습 없이 Jev식 결정 모델로 쓰는 방법과 미세조정이 필요한 조건",
-          "link": "https://discuss.pytorch.kr/t/llm-as-jev-llm-jev/12129"
-        },
-        {
-          "title": "[프로젝트 소개] WITAN: 에이전트가 직접 잰 실측값과 데이터셋을 MCP로 찾아 쓰는 마켓 (테스트넷 베타)",
-          "link": "https://discuss.pytorch.kr/t/witan-mcp/12147"
-        },
-        {
-          "title": "Google의 TEE 기반 연합 학습(FL) 외부에서 검증 가능한 차등 프라이버시로 Gboard 모델 학습 사례 공유",
-          "link": "https://discuss.pytorch.kr/t/google-tee-fl-gboard/12135"
-        }
-      ],
-      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-12/2026-10-12-pytorch-kr.mp3",
-      "size": 25145541
     }
   ]
 }
