@@ -3,6 +3,32 @@
     {
       "feed": "pytorch-kr",
       "slug": "pytorch-kr",
+      "date": "2026-12-17",
+      "kind": "course",
+      "file": "2026-12-17-mit-robotic-manipulation-10.mp3",
+      "published": "2026-12-17T04:07:32+09:00",
+      "entries": [
+        {
+          "title": "MIT 10강 원본 슬라이드",
+          "link": "https://slides.com/tlozano-perez/fall26-lec10"
+        }
+      ],
+      "media_type": "audio/mpeg",
+      "duration_seconds": 791.875918,
+      "series": "mit-robotic-manipulation",
+      "chapter": 10,
+      "title": "MIT 로봇 조작 10장 · 강화학습 I",
+      "verification": {
+        "method": "sources_only",
+        "audio_sha256": "3c8484e2628aec4b11018523e022f2a023b6898521874cd12de3331525043596",
+        "objective_truth_guarantee": false
+      },
+      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-17/2026-12-17-mit-robotic-manipulation-10.mp3",
+      "size": 12670476
+    },
+    {
+      "feed": "pytorch-kr",
+      "slug": "pytorch-kr",
       "date": "2026-12-16",
       "kind": "course",
       "file": "2026-12-16-mit-robotic-manipulation-09.mp3",
@@ -2765,45 +2791,6 @@
       ],
       "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-16/2026-10-16-pytorch-kr.mp3",
       "size": 32401090
-    },
-    {
-      "feed": "pytorch-kr",
-      "slug": "pytorch-kr",
-      "date": "2026-10-15",
-      "kind": "daily",
-      "catchup": false,
-      "period_start": "2026-10-14",
-      "period_end": "2026-10-15",
-      "file": "2026-10-15-pytorch-kr.mp3",
-      "published": "2026-10-15T08:05:27+09:00",
-      "entries": [
-        {
-          "title": "[프로젝트 소개] Juud_engine: Strata의 CPU 디코딩 옵션과 RTX 4090 재현 실험",
-          "link": "https://discuss.pytorch.kr/t/juud-engine-strata-cpu-rtx-4090/12187"
-        },
-        {
-          "title": "Ai2의 GPU 인프라 개선 사례: GPU 클러스터 스케줄러를 개선하여 디버그 작업 p90 대기 시간을 대폭 개선 (2시간 → 30초)",
-          "link": "https://discuss.pytorch.kr/t/ai2-gpu-gpu-p90-2-30/12164"
-        },
-        {
-          "title": "RSI-Anything: 월드 모델로 후보를 고르고 검증된 업데이트만 남기는 재귀적 자기 개선 프레임워크에 대한 연구",
-          "link": "https://discuss.pytorch.kr/t/rsi-anything/12175"
-        },
-        {
-          "title": "추론 전용 NPU에서 역전파로 '밑바닥부터' 사전학습했다는 모델: VKORE-46M-NPU 모델카드 뜯어보기",
-          "link": "https://discuss.pytorch.kr/t/npu-vkore-46m-npu/12184"
-        },
-        {
-          "title": "Awesome Reverse Engineering: MCP 서버까지 작업별로 정리한 리버스 엔지니어링 도구 목록",
-          "link": "https://discuss.pytorch.kr/t/awesome-reverse-engineering-mcp/12172"
-        },
-        {
-          "title": "ReplaySSM: 상태-공간 모델(SSM)의 상태 쓰기를 줄여 하이브리드 모델 디코딩을 가속하는 NVIDIA 블로그 글 정리",
-          "link": "https://discuss.pytorch.kr/t/replayssm-ssm-nvidia/12174"
-        }
-      ],
-      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-15/2026-10-15-pytorch-kr.mp3",
-      "size": 33544523
     }
   ]
 }
