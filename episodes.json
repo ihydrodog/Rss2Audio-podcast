@@ -3,6 +3,32 @@
     {
       "feed": "pytorch-kr",
       "slug": "pytorch-kr",
+      "date": "2026-12-16",
+      "kind": "course",
+      "file": "2026-12-16-mit-robotic-manipulation-09.mp3",
+      "published": "2026-12-16T12:55:39+09:00",
+      "entries": [
+        {
+          "title": "MIT 9강 원본 슬라이드",
+          "link": "https://slides.com/russtedrake/fall26-lec9"
+        }
+      ],
+      "media_type": "audio/mpeg",
+      "duration_seconds": 930.716735,
+      "series": "mit-robotic-manipulation",
+      "chapter": 9,
+      "title": "MIT 로봇 조작 09장 · 행동 모방 II",
+      "verification": {
+        "method": "sources_only",
+        "audio_sha256": "0e5192534b26b27a846ba58d5369741b0e69f45ebbe442aa5125f309e2465fde",
+        "objective_truth_guarantee": false
+      },
+      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-16/2026-12-16-mit-robotic-manipulation-09.mp3",
+      "size": 14891929
+    },
+    {
+      "feed": "pytorch-kr",
+      "slug": "pytorch-kr",
       "date": "2026-12-15",
       "kind": "course",
       "file": "2026-12-15-mit-robotic-manipulation-08.mp3",
@@ -2778,41 +2804,6 @@
       ],
       "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-15/2026-10-15-pytorch-kr.mp3",
       "size": 33544523
-    },
-    {
-      "feed": "pytorch-kr",
-      "slug": "pytorch-kr",
-      "date": "2026-10-14",
-      "kind": "daily",
-      "catchup": false,
-      "period_start": "2026-10-13",
-      "period_end": "2026-10-14",
-      "file": "2026-10-14-pytorch-kr.mp3",
-      "published": "2026-10-14T08:45:34+09:00",
-      "entries": [
-        {
-          "title": "Vercel, 지난 6월 공개한 오픈소스 에이전트 프레임워크 eve를 기반으로 한 100개 이상의 사내 에이전트 운영 경험 공유",
-          "link": "https://discuss.pytorch.kr/t/vercel-6-eve-100/12139"
-        },
-        {
-          "title": "Muse Wonder, Meta가 출시한 장기 코딩 평가 1위 및 Claude Opus 5.5과 유사한 성능의 에이전트 모델",
-          "link": "https://discuss.pytorch.kr/t/muse-wonder-meta-1-claude-opus-5-5/12171"
-        },
-        {
-          "title": "a16z State of Markets II: 설비투자와 토큰 수요로 본 2026년 AI 시장 현황 [영문/PDF/90p]",
-          "link": "https://discuss.pytorch.kr/t/a16z-state-of-markets-ii-2026-ai-pdf-90p/12142"
-        },
-        {
-          "title": "Anthropic이 공개한, Claude 모델 평가 중 발생한 4가지 의도치 않은 행동들에 대한 모델 행동 보고서",
-          "link": "https://discuss.pytorch.kr/t/anthropic-claude-4/12165"
-        },
-        {
-          "title": "Unsloth, LLM을 Laya, Clef와 같인 Jev식 결정 모델을 미세조정하고 로컬에서 서빙하는 학습 가이드 공개",
-          "link": "https://discuss.pytorch.kr/t/unsloth-llm-laya-clef-jev/12158"
-        }
-      ],
-      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-14/2026-10-14-pytorch-kr.mp3",
-      "size": 50468106
     }
   ]
 }

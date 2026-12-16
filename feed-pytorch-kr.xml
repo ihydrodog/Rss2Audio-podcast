@@ -5,10 +5,17 @@
     <link>https://ihydrodog.github.io/Rss2Audio-podcast</link>
     <description>RSS 뉴스로 만든 데일리 팟캐스트</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:29:28 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:55:39 +0900</lastBuildDate>
     <atom:link href="https://ihydrodog.github.io/Rss2Audio-podcast/feed-pytorch-kr.xml" rel="self" type="application/rss+xml" />
     <itunes:author>hyrodog</itunes:author>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>MIT 로봇 조작 09장 · 행동 모방 II</title>
+      <description>&lt;p&gt;MIT 6.4210/6.4212 가을학기 교안을 바탕으로 만든 한국어 학습 오디오입니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://slides.com/russtedrake/fall26-lec9"&gt;MIT 9강 원본 슬라이드&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 12:55:39 +0900</pubDate>
+      <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-16/2026-12-16-mit-robotic-manipulation-09.mp3</guid>
+      <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-16/2026-12-16-mit-robotic-manipulation-09.mp3" length="14891929" type="audio/mpeg" />
+    </item>
     <item>
       <title>MIT 로봇 조작 08장 · 행동 모방 I</title>
       <description>&lt;p&gt;MIT 6.4210/6.4212 가을학기 교안을 바탕으로 만든 한국어 학습 오디오입니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://slides.com/russtedrake/fall26-lec8"&gt;MIT 8강 원본 슬라이드&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
@@ -421,13 +428,6 @@
       <pubDate>Thu, 15 Oct 2026 08:05:27 +0900</pubDate>
       <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-15/2026-10-15-pytorch-kr.mp3</guid>
       <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-15/2026-10-15-pytorch-kr.mp3" length="33544523" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>pytorch-kr 2026-10-14</title>
-      <description>&lt;p&gt;오늘의 기사 5개&lt;/p&gt;&lt;p&gt;입력 소스 목록입니다. 실제 음성에서 모든 기사를 다뤘다는 검증 결과는 아닙니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/vercel-6-eve-100/12139"&gt;Vercel, 지난 6월 공개한 오픈소스 에이전트 프레임워크 eve를 기반으로 한 100개 이상의 사내 에이전트 운영 경험 공유&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/muse-wonder-meta-1-claude-opus-5-5/12171"&gt;Muse Wonder, Meta가 출시한 장기 코딩 평가 1위 및 Claude Opus 5.5과 유사한 성능의 에이전트 모델&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/a16z-state-of-markets-ii-2026-ai-pdf-90p/12142"&gt;a16z State of Markets II: 설비투자와 토큰 수요로 본 2026년 AI 시장 현황 [영문/PDF/90p]&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/anthropic-claude-4/12165"&gt;Anthropic이 공개한, Claude 모델 평가 중 발생한 4가지 의도치 않은 행동들에 대한 모델 행동 보고서&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/unsloth-llm-laya-clef-jev/12158"&gt;Unsloth, LLM을 Laya, Clef와 같인 Jev식 결정 모델을 미세조정하고 로컬에서 서빙하는 학습 가이드 공개&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
-      <pubDate>Wed, 14 Oct 2026 08:45:34 +0900</pubDate>
-      <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-14/2026-10-14-pytorch-kr.mp3</guid>
-      <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-14/2026-10-14-pytorch-kr.mp3" length="50468106" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
