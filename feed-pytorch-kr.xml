@@ -5,10 +5,17 @@
     <link>https://ihydrodog.github.io/Rss2Audio-podcast</link>
     <description>RSS 뉴스로 만든 데일리 팟캐스트</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:07:32 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:20:57 +0900</lastBuildDate>
     <atom:link href="https://ihydrodog.github.io/Rss2Audio-podcast/feed-pytorch-kr.xml" rel="self" type="application/rss+xml" />
     <itunes:author>hyrodog</itunes:author>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>MIT 로봇 조작 11장 · 강화학습 II</title>
+      <description>&lt;p&gt;MIT 6.4210/6.4212 가을학기 교안을 바탕으로 만든 한국어 학습 오디오입니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://slides.com/tlozano-perez/fall26-lec11"&gt;MIT 11강 원본 슬라이드&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 00:20:57 +0900</pubDate>
+      <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-18/2026-12-18-mit-robotic-manipulation-11.mp3</guid>
+      <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-18/2026-12-18-mit-robotic-manipulation-11.mp3" length="15910914" type="audio/mpeg" />
+    </item>
     <item>
       <title>MIT 로봇 조작 10장 · 강화학습 I</title>
       <description>&lt;p&gt;MIT 6.4210/6.4212 가을학기 교안을 바탕으로 만든 한국어 학습 오디오입니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://slides.com/tlozano-perez/fall26-lec10"&gt;MIT 10강 원본 슬라이드&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
@@ -421,13 +428,6 @@
       <pubDate>Sat, 17 Oct 2026 07:34:41 +0900</pubDate>
       <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-17/2026-10-17-pytorch-kr.mp3</guid>
       <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-17/2026-10-17-pytorch-kr.mp3" length="31727776" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>pytorch-kr 2026-10-16</title>
-      <description>&lt;p&gt;오늘의 기사 4개&lt;/p&gt;&lt;p&gt;입력 소스 목록입니다. 실제 음성에서 모든 기사를 다뤘다는 검증 결과는 아닙니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/liquid-ai-2b-moe-lfm2-5-24b-a2b-feat-hermes-agent/12188"&gt;Liquid AI, 활성 2B로 로컬 에이전트를 돌리는 MoE 추론 모델 LFM2.5-24B-A2B 공개 (feat. Hermes Agent)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/dmis-lm-32k-ultrabert/12199"&gt;고려대 DMIS 연구실, 마스킹 비율마다 LM 헤드를 나눠 분류와 검색을 함께 잡은 32K 인코더 UltraBERT 공개&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/studentsim-ai-microsoft/12173"&gt;StudentSim: 개별 학생을 흉내내는 시뮬레이터로 AI 튜터를 검증하는 방법에 대한 Microsoft의 연구&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/mass-multi-agent-self-supervision-rsi-feat-sakanaai/12176"&gt;MASS(Multi-Agent Self-Supervision): 자신을 복제한 에이전트 팀의 작업 궤적으로 학습하는 재귀적 자기 개선(RSI)에 대한 연구 (feat. SakanaAI)&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
-      <pubDate>Fri, 16 Oct 2026 08:00:30 +0900</pubDate>
-      <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-16/2026-10-16-pytorch-kr.mp3</guid>
-      <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-16/2026-10-16-pytorch-kr.mp3" length="32401090" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

@@ -3,6 +3,32 @@
     {
       "feed": "pytorch-kr",
       "slug": "pytorch-kr",
+      "date": "2026-12-18",
+      "kind": "course",
+      "file": "2026-12-18-mit-robotic-manipulation-11.mp3",
+      "published": "2026-12-18T00:20:57+09:00",
+      "entries": [
+        {
+          "title": "MIT 11강 원본 슬라이드",
+          "link": "https://slides.com/tlozano-perez/fall26-lec11"
+        }
+      ],
+      "media_type": "audio/mpeg",
+      "duration_seconds": 994.403265,
+      "series": "mit-robotic-manipulation",
+      "chapter": 11,
+      "title": "MIT 로봇 조작 11장 · 강화학습 II",
+      "verification": {
+        "method": "sources_only",
+        "audio_sha256": "c9a9393e392442107f666151f49454c52d43042ecf9daddbebeb93b0fa92278c",
+        "objective_truth_guarantee": false
+      },
+      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-18/2026-12-18-mit-robotic-manipulation-11.mp3",
+      "size": 15910914
+    },
+    {
+      "feed": "pytorch-kr",
+      "slug": "pytorch-kr",
       "date": "2026-12-17",
       "kind": "course",
       "file": "2026-12-17-mit-robotic-manipulation-10.mp3",
@@ -2760,37 +2786,6 @@
       ],
       "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-17/2026-10-17-pytorch-kr.mp3",
       "size": 31727776
-    },
-    {
-      "feed": "pytorch-kr",
-      "slug": "pytorch-kr",
-      "date": "2026-10-16",
-      "kind": "daily",
-      "catchup": false,
-      "period_start": "2026-10-15",
-      "period_end": "2026-10-16",
-      "file": "2026-10-16-pytorch-kr.mp3",
-      "published": "2026-10-16T08:00:30+09:00",
-      "entries": [
-        {
-          "title": "Liquid AI, 활성 2B로 로컬 에이전트를 돌리는 MoE 추론 모델 LFM2.5-24B-A2B 공개 (feat. Hermes Agent)",
-          "link": "https://discuss.pytorch.kr/t/liquid-ai-2b-moe-lfm2-5-24b-a2b-feat-hermes-agent/12188"
-        },
-        {
-          "title": "고려대 DMIS 연구실, 마스킹 비율마다 LM 헤드를 나눠 분류와 검색을 함께 잡은 32K 인코더 UltraBERT 공개",
-          "link": "https://discuss.pytorch.kr/t/dmis-lm-32k-ultrabert/12199"
-        },
-        {
-          "title": "StudentSim: 개별 학생을 흉내내는 시뮬레이터로 AI 튜터를 검증하는 방법에 대한 Microsoft의 연구",
-          "link": "https://discuss.pytorch.kr/t/studentsim-ai-microsoft/12173"
-        },
-        {
-          "title": "MASS(Multi-Agent Self-Supervision): 자신을 복제한 에이전트 팀의 작업 궤적으로 학습하는 재귀적 자기 개선(RSI)에 대한 연구 (feat. SakanaAI)",
-          "link": "https://discuss.pytorch.kr/t/mass-multi-agent-self-supervision-rsi-feat-sakanaai/12176"
-        }
-      ],
-      "url": "https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-16/2026-10-16-pytorch-kr.mp3",
-      "size": 32401090
     }
   ]
 }
