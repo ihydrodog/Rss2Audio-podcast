@@ -5,10 +5,17 @@
     <link>https://ihydrodog.github.io/Rss2Audio-podcast</link>
     <description>RSS 뉴스로 만든 데일리 팟캐스트</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:20:57 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:16:25 +0900</lastBuildDate>
     <atom:link href="https://ihydrodog.github.io/Rss2Audio-podcast/feed-pytorch-kr.xml" rel="self" type="application/rss+xml" />
     <itunes:author>hyrodog</itunes:author>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>MIT 로봇 조작 12장 · 모델 기반 학습 I</title>
+      <description>&lt;p&gt;MIT 6.4210/6.4212 가을학기 교안을 바탕으로 만든 한국어 학습 오디오입니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://slides.com/tlozano-perez/fall26-lec12"&gt;MIT 12강 원본 슬라이드&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 00:16:25 +0900</pubDate>
+      <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-19/2026-12-19-mit-robotic-manipulation-12.mp3</guid>
+      <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-12-19/2026-12-19-mit-robotic-manipulation-12.mp3" length="21573007" type="audio/mpeg" />
+    </item>
     <item>
       <title>MIT 로봇 조작 11장 · 강화학습 II</title>
       <description>&lt;p&gt;MIT 6.4210/6.4212 가을학기 교안을 바탕으로 만든 한국어 학습 오디오입니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://slides.com/tlozano-perez/fall26-lec11"&gt;MIT 11강 원본 슬라이드&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
@@ -421,13 +428,6 @@
       <pubDate>Sun, 18 Oct 2026 07:08:18 +0900</pubDate>
       <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-18/2026-10-18-weekly-pytorch-kr.mp3</guid>
       <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-18/2026-10-18-weekly-pytorch-kr.mp3" length="38204679" type="audio/mpeg" />
-    </item>
-    <item>
-      <title>pytorch-kr 2026-10-17</title>
-      <description>&lt;p&gt;오늘의 기사 6개&lt;/p&gt;&lt;p&gt;입력 소스 목록입니다. 실제 음성에서 모든 기사를 다뤘다는 검증 결과는 아닙니다.&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/strata-12gb-pc-125b-qwen3-8-flash-next/12189"&gt;Strata: 12GB 그래픽카드 PC에서 125B 모델 Qwen3.8-Flash-Next만을 위해 만든 추론 엔진&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/digup-embeddinggemma-2-pdf-macos-spotlight/12205"&gt;DigUp: EmbeddingGemma 2 모델로 사진, PDF, 녹음, 영상 속 내용을 문장으로 찾는 (macOS의 Spotlight와 같은) 로컬 파일 검색 앱 🔍&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/vlm-cpu-rag-feat-pymupdf-pro/12211"&gt;텍스트 레이어가 있는 문서까지 VLM 파서로 처리해야 할까? - CPU 기반 네이티브 추출로 RAG 문서 파싱하기 (feat. PyMuPDF Pro)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/meta-mac-studio-816b-muse-spark-open-feat-mlx/12209"&gt;Meta, Mac Studio 두 대에서 돌아가는 816B 오픈 웨이트 모델 Muse Spark Open 공개 (feat. MLX)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/ai-dlc-claude-code-codex-feat-aws/12204"&gt;AI-DLC: Claude Code와 Codex 등에서 요구사항부터 배포까지 진행하며, 필요한 경우 사람 승인 단계를 강제하는 워크플로우 (feat. AWS)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://discuss.pytorch.kr/t/videojev-qa-system-one/12203"&gt;VideoJev: 답을 생성하는 대신 후보를 채점해 비디오 구간 찾기와 객관식 QA를 푸는 System One 모델 공개&lt;/a&gt;&lt;/li&gt;&lt;/ol&gt;</description>
-      <pubDate>Sat, 17 Oct 2026 07:34:41 +0900</pubDate>
-      <guid isPermaLink="true">https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-17/2026-10-17-pytorch-kr.mp3</guid>
-      <enclosure url="https://github.com/ihydrodog/Rss2Audio-podcast/releases/download/2026-10-17/2026-10-17-pytorch-kr.mp3" length="31727776" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
